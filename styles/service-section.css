@@ -1,0 +1,158 @@
+.service-section {
+  background-color: #FCF5ED;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 2rem 8.5rem 2rem;
+}
+
+.service-content {
+  max-width: 800px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.red-dumbell-icon {
+  margin-bottom: 1rem;
+}
+
+.service-content h3 {
+  font-size: 1rem;
+  color: #F4BF96;
+  margin-bottom: 0.5rem;
+}
+
+.service-content h2 {
+  color: #CE5A67;
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.service-content p {
+  text-align: center;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+
+  margin-top: 3.5rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.service-box,
+.service-box2,
+.service-box3,
+.service-box4 {
+  background-image: linear-gradient(rgba(31, 23, 23, 0.5), rgba(31, 23, 23, 0.8)),
+    url(../styles/images/gymate-personaltraining-img.png);
+  background-size: cover;
+  background-position: 65% 50%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 400px;
+
+  padding: 2rem 1.5rem;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 10px 10px 15px rgba(31, 23, 23, 0.5);
+  transition: transform 0.3s ease-in-out;
+}
+
+.service-box h2,
+p,
+.service-box2 h2,
+p,
+.service-box3 h2,
+p,
+.service-box4 h2,
+p {
+  text-align: center;
+}
+
+.service-box h2,
+.service-box2 h2,
+.service-box3 h2,
+.service-box4 h2 {
+  color: #F4BF96;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.service-box p,
+.service-box2 p,
+.service-box3 p,
+.service-box4 p {
+  color: #FCF5ED;
+  margin-bottom: 1.5rem;
+}
+
+.service-box:hover,
+.service-box2:hover,
+.service-box3:hover,
+.service-box4:hover {
+  transform: scale(1.05);
+}
+
+.service-box2 {
+  background-image: linear-gradient(rgba(31, 23, 23, 0.7), rgba(31, 23, 23, 0.9)),
+    url(../styles/images/gymate-smallgrouppersonaltraining-img.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.service-box3 {
+  background-image: linear-gradient(rgba(31, 23, 23, 0.7), rgba(31, 23, 23, 0.9)),
+    url(../styles/images/gymate-nutritionCoaching-img.png);
+  background-size: cover;
+  background-position: 70% 50%;
+}
+
+.service-box4 {
+  background-image: linear-gradient(rgba(31, 23, 23, 0.7), rgba(31, 23, 23, 0.9)),
+    url(../styles/images/gymate-onlineFitness-img.png);
+  background-size: cover;
+  background-position: 20% 50%;
+}
+
+.learn-more-button {
+  background-color: transparent;
+  font-family: Haeder, Arial;
+  text-transform: uppercase;
+  font-size: 1rem;
+  color: #F4BF96;
+  border: solid;
+  border-width: 2px;
+  border-color: #F4BF96;
+  padding: 15px;
+  width: 170px;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, transform 0.15s ease-in-out, cursor 0.15s;
+}
+
+.learn-more-button:hover {
+  color: #CE5A67;
+  border-color: #CE5A67;
+  transform: scale(1.05);
+}
+
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
